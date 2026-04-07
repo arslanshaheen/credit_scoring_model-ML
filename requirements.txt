@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+notebook
+jupyterlab
+matplotlib
+streamlit
+openpyxl
+sqlalchemy
