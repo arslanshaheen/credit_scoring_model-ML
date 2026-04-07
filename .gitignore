@@ -1,0 +1,17 @@
+.venv/
+.tmpvenv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Datasets / outputs (avoid uploading large or sensitive files)
+*.xlsx
+*.xls
+*.xlsm
+*.db
+*.sqlite
+
+# Streamlit secrets (if you add any later)
+.streamlit/secrets.toml
+
